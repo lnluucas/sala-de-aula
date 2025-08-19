@@ -18,10 +18,14 @@ function pergunta(questao) {
 async function perguntarNome(){
     const primeiroNome = await pergunta("Qual seu nome?");
     const ultimoNome = await pergunta("Qual é o seu sobrenome?");
-    }
+   
 
     console.log(`Olá, ${primeiroNome} ${ultimoNome}`);
+    rl.close();
 
-    jh
+     }
+     perguntarNome();
 
+
+ 
 
